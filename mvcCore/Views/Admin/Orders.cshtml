@@ -1,0 +1,92 @@
+﻿@model List<mvcCore.Models.Invoice>
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+
+<div class="container mt-2">
+   <h1 class="mt-4">Orders</h1>
+    <ol class="breadcrumb mb-4">
+        @* <li class="breadcrumb-item active">Orders</li> *@
+    </ol>
+
+    @if (Model.Count > 0)
+    {
+        @*    <div class="card shadow-lg p-4 my-4">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <h5><strong>Order No:</strong> @Model[0].Id</h5>
+                        </div>
+                        <div class="col-md-4">
+                            <h5><strong> Invoice No:</strong> @Model[0].InvoiceId</h5>
+                        </div>
+                        <div class="col-md-4">
+                                <h5><strong>Date:</strong> @DateTime.Now</h5>
+                        </div>
+                    </div>
+                </div> *@
+
+                   <table class="table table-hover shadow-sm"  id="datatablesSimple">
+                            <thead class="bg-secondary text-white">
+                            <tr>
+                                <th>Sr. No</th>
+                                <th>Invoice ID</th>
+                                <th>Total Price</th>
+                                <th>Order Date</th>
+                                <th>Status</th>
+                                <th>Address</th>
+                                <th>Details</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                @for (int i = 0; i < Model.Count; i++)
+                {
+                    var invoice = Model[i];
+                                            <tr>
+                                                <td>@(i + 1)</td>
+                                                <td>@invoice.Id</td>
+                                                <td>@invoice.TotalAmount.ToString("F2")$</td>
+                                                <td>@invoice.InvoiceDate</td>
+                                                <td>
+                                                    <span class="badge 
+                                                        @(invoice.Status == "Pending" ? "bg-warning text-dark" : 
+                                                          invoice.Status == "Delivered" ? "bg-success" : 
+                                                          invoice.Status == "Cancel" ? "bg-danger" : "bg-secondary")">
+                                                               @invoice.Status
+                                                    </span>
+                                                </td>
+                                                <td>@invoice.Address</td>
+                                                <td>
+                                                            <div class="d-flex gap-2">
+                                                                <a class="btn btn-info btn-sm" asp-action="index" asp-controller="Order" asp-route-invoiceId="@invoice.Id">Details</a>
+                                                                @if (invoice.Status == "Pending")
+                                                                {
+                                                                <a class="btn btn-success btn-sm" asp-action="OrderDelivered" asp-controller="Admin" asp-route-id="@invoice.Id">Delivered</a>
+                                                                <a class="btn btn-danger btn-sm" asp-action="OrderCancel" asp-controller="Admin" asp-route-id="@invoice.Id">Cancel</a>
+                                                                }
+                                                            </div>
+                                                </td>
+                                            </tr>
+                }
+                        </tbody>
+                    </table>
+
+        @* <div class="card p-4 shadow-sm mt-4">
+                     <h4 class="fw-bold text-end">Total Bill: <span class="text-success">@Model.Sum(o => o.TotalAmount).ToString("F2")$</span></h4>
+                </div> *@
+
+
+                   @*  <div class="text-end mt-4">
+                        <a asp-action="index" asp-controller="Home" class="btn btn-lg btn-primary shadow">
+                             Go to Home
+                        </a>
+                    </div> *@
+    }
+    else
+    {
+                    <div class="text-center my-5">
+                        <h4 class="text-danger">🚫 Order list is Empty!</h4>
+                        <p class="text-muted">Looks like you haven't placed any orders yet.</p>
+                    </div>
+    }
+</div>

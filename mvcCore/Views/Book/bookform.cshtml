@@ -1,0 +1,83 @@
+﻿@model mvcCore.Models.Book
+
+@{
+    ViewData["Title"] = "Add New Book";
+}
+
+<h2>Add New Book</h2>
+
+<form asp-action="Create">
+    <div class="form-group">
+        <label asp-for="Image" class="control-label"></label>
+        <input asp-for="Image" class="form-control" />
+        <span asp-validation-for="Image" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Name" class="control-label"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Author" class="control-label"></label>
+        <input asp-for="Author" class="form-control" />
+        <span asp-validation-for="Author" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Format" class="control-label"></label>
+        <input asp-for="Format" class="form-control" />
+        <span asp-validation-for="Format" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="BookDepositoryStars" class="control-label"></label>
+        <input asp-for="BookDepositoryStars" class="form-control" />
+        <span asp-validation-for="BookDepositoryStars" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Price" class="control-label"></label>
+        <input asp-for="Price" class="form-control" />
+        <span asp-validation-for="Price" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Currency" class="control-label"></label>
+        <input asp-for="Currency" class="form-control" />
+        <span asp-validation-for="Currency" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="OldPrice" class="control-label"></label>
+        <input asp-for="OldPrice" class="form-control" />
+        <span asp-validation-for="OldPrice" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Isbn" class="control-label"></label>
+        <input asp-for="Isbn" class="form-control" />
+        <span asp-validation-for="Isbn" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Category" class="control-label"></label>
+        <input asp-for="Category" class="form-control" />
+        <span asp-validation-for="Category" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="ImgPaths" class="control-label"></label>
+        <input asp-for="ImgPaths" class="form-control" />
+        <span asp-validation-for="ImgPaths" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="ImagePath" class="control-label"></label>
+        <input asp-for="ImagePath" class="form-control" />
+        <span asp-validation-for="ImagePath" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <input type="submit" value="Create" class="btn btn-primary" />
+    </div>
+</form>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

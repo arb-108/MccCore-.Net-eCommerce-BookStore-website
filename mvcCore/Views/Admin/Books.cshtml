@@ -1,0 +1,75 @@
+﻿@model IEnumerable<mvcCore.Models.Book>
+
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Books";
+}
+
+@* <div id="loader" class="loader" style="display: none;">
+    <div class="spinner"></div>
+</div> *@
+<div class="listdiv" id="listdiv">
+   <h1 class="mt-4">Books</h1>
+    <ol class="breadcrumb mb-4">
+        @* <li class="breadcrumb-item active">Books</li> *@
+    </ol>
+
+<table class="table"  id="datatablesSimple">
+    <thead>
+        <tr>
+            <th>ID</th>
+
+            <th>Name</th>
+            <th>Author</th>
+
+            <th>Price</th>
+
+            <th>ISBN</th>
+            <th>Category</th>
+
+            <th>Image Path</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+            @foreach (var book in Model)
+            {
+                    <tr>
+                        <td>@book.Id</td>
+                        <td>@book.Name</td>
+                        <td>@book.Author</td>
+                        <td>@book.Price?.ToString("F2")$</td>
+                        <td>@book.Isbn</td>
+                        <td>@book.Category</td>
+                        <td>@book.ImagePath</td>
+                        <td >
+                                   <div class="d-flex gap-2">
+                                        <a class="btn btn-info" asp-action="Details" asp-route-id="@book.Id" asp-controller="Book">Details</a>
+                                        <a class="btn btn-warning btn-sm" asp-action="Edit" asp-route-id="@book.Id">Edit</a>
+                                        <a class="btn btn-danger btn-sm" asp-action="Delete" asp-route-id="@book.Id">Delete</a>
+                                    </div>
+                        </td>
+                    </tr>
+            }
+    </tbody>
+</table>
+</div>
+
+
+<script>
+                    const footer = document.querySelector("header");
+        const footerHeight = footer.offsetHeight;
+        console.log("Footer Height:", footerHeight);
+                document.addEventListener("DOMContentLoaded", function () {
+                    // Show the loader
+                    document.getElementById("loader").style.display = "flex";
+                    document.getElementById("listdiv").style.display = "none";
+
+                    // Simulate data loading (replace this with your actual data fetching logic)
+                    setTimeout(function () {
+                        // Hide the loader after data is loaded
+                        document.getElementById("loader").style.display = "none";
+                        document.getElementById("listdiv").style.display = "block";
+                    }, 1000); // Simulate a 2-second delay
+                })
+ </script>

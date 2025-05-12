@@ -1,0 +1,74 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using mvcCore.Models
+
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+<ul class="navbar-nav align-items-center">
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-controller="Book" asp-action="productlist">Books</a>
+    </li>
+    @if (SignInManager.IsSignedIn(User))
+    {
+        @if (User.Identity.IsAuthenticated && User.IsInRole("Admin"))
+        {
+            <li class="nav-item">
+                <a class="nav-link text-dark" asp-controller="Admin" asp-action="Dashboard">Admin Dashboard</a>
+            </li>
+        }
+
+        var currentUser = await UserManager.GetUserAsync(User);
+        string fullName = currentUser?.FullName ?? "User";
+       @*  <li class="nav-item">
+            <a id="manage" class="nav-link text-dark">Hello @fullName</a>
+        </li> *@
+       @*  <li class="nav-item">
+            <a class="nav-link text-dark" asp-controller="Account" asp-action="Logout">LogOut</a>
+        </li> *@
+        @await Component.InvokeAsync("Cart")
+                @* <li class="nav-item dropdown">
+         <a class="nav-link dropdown-toggle d-flex align-items-center" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="border: none;">
+                <img src="~/Images/avatar.png" alt="Profile" class="rounded-circle border" width="40" height="40">
+        </a>
+        <div class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+            <a class="dropdown-item" href="#">Action</a>
+            <a class="dropdown-item" href="#">Another action</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="#">Something else here</a>
+        </div>
+     </li> *@
+        <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle d-flex align-items-center" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="border: none;">
+                <img src="~/Images/avatar.png" alt="Profile" class="rounded-circle border" width="40" height="40">
+        </a>
+        <div class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+
+            <a class="dropdown-item" asp-action="Orders" asp-controller="Order">Orders</a>
+                    <a class="dropdown-item" asp-action="changePassword" asp-controller="Account" asp-route-username=@currentUser.UserName>Change Password</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" asp-controller="Account" asp-action="Logout">Log Out</a>
+        </div>
+    </li> 
+       
+
+       @*  <li class="nav-item position-relative">
+            <a class="nav-link text-dark" asp-controller="Book" asp-action="Cart">Cart</a>
+            @{
+                int cartItemCount = Model?.Count ?? 0; 
+            }
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                @cartItemCount
+            </span>
+        </li> *@
+
+    }
+    else
+    {
+        <li class="nav-item">
+            <a class="nav-link text-dark" asp-controller="Account" asp-action="Register">Register</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link text-dark" asp-controller="Account" asp-action="Login">Login</a>
+        </li>
+    }
+</ul>

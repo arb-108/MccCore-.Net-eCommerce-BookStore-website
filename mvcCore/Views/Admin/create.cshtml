@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Create Role";
+}
+
+<h2>Create Role</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label for="roleName">Role Name</label>
+        <input type="text" name="roleName" class="form-control" required />
+    </div>
+    <button type="submit" class="btn btn-primary">Create</button>
+</form>
+
+@if (!ViewData.ModelState.IsValid)
+{
+        <div class="alert alert-danger">
+            <ul>
+            @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+            {
+                        <li>@error.ErrorMessage</li>
+            }
+            </ul>
+        </div>
+}

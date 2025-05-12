@@ -1,0 +1,101 @@
+﻿@* @model IEnumerable<mvcCore.Models.Book> *@
+@model X.PagedList.IPagedList<mvcCore.Models.Book>
+@using X.PagedList.Mvc.Core
+
+
+@{
+    ViewData["Title"] = "Books";
+}
+
+<div class="listdiv" id="listdiv">
+   <div class="container d-flex justify-content-between align-items-center p-3 bg-grey shadow-sm rounded my-2">
+    <h2 class="text-dark fw-bold m-0">Books</h2>
+
+    <form class="d-flex gap-2" asp-action="Productlist" asp-controller="Book" method="post">
+         <input class="form-control mr-sm-2" type="search" name="bookname" placeholder="Search Book" required>
+      <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+    </form>
+</div>
+
+    <div class="container">
+        <div class="row row-cols-1 row-cols-md-3 g-3 "> 
+            @foreach (var book in Model)
+            {
+                       <div class="col">
+        <div class="card h-100 shadow-sm" style="max-width: 100%; font-size: 0.85rem; position: relative;">
+            @* <a asp-action="details" asp-route-id="@book.Id" class="stretched-link text-decoration-none"></a>   *@
+                <div class="row g-0 justify-content-between">
+                <div class="col-8 d-flex align-items-center">
+                    <div class="card-body p-2">
+                        <h6 class="card-title mb-1 fw-bold" style="font-size: 1rem;">@book.Name</h6>
+                        <p class="card-text text-muted mb-1"><strong>Author:</strong> @book.Author</p>
+                        <p class="card-text mb-1"><strong>Price:</strong> @book.Price?.ToString("F2")$</p>
+                        <p class="card-text mb-1"><strong>ISBN:</strong> @book.Isbn</p>
+                        <p class="card-text mb-2"><strong>Category:</strong> @book.Category</p>
+                        <a  asp-action="AddToCart" asp-route-id="@book.Id" class="btn btn-sm btn-primary px-2 py-1" >Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="col-4 d-flex align-items-center">
+                    <img src="@Url.Content("~/Images/book-covers/" + book.ImagePath)" 
+                         class="img-fluid rounded-end" 
+                         alt="Book Cover"
+                         style="max-height: 150px; object-fit: cover;" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </div>
+
+            }
+        </div>
+    </div>
+
+     @if (Model.PageCount > 1)
+    {
+        <div class="text-center mt-4">
+            @Html.PagedListPager(Model, page => Url.Action("Productlist", new { page }))
+        </div>
+    } 
+    @* @if (Model.PageCount > 1)
+    {
+        <nav>
+            <ul class="pagination justify-content-center">
+                @if (Model.HasPreviousPage)
+                {
+                        <li class="page-item">
+                            <a class="page-link" href="@Url.Action("Productlist", new { page = Model.PageNumber - 1 })">Previous</a>
+                        </li>
+                }
+
+                @for (int i = 1; i <= Model.PageCount; i++)
+                {
+                        <li class="page-item @(i == Model.PageNumber ? "active" : "")">
+                            <a class="page-link" href="@Url.Action("Productlist", new { page = i })">@i</a>
+                        </li>
+                }
+
+                @if (Model.HasNextPage)
+                {
+                        <li class="page-item">
+                            <a class="page-link" href="@Url.Action("Productlist", new { page = Model.PageNumber + 1 })">Next</a>
+                        </li>
+                }
+            </ul>
+        </nav>
+    } *@
+
+</div>
+
+@section Scripts {
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                document.getElementById("loader").style.display = "flex";
+                document.getElementById("listdiv").style.display = "none";
+
+                setTimeout(function () {
+                    document.getElementById("loader").style.display = "none";
+                    document.getElementById("listdiv").style.display = "block";
+                }, 1000);
+            });
+        </script>
+}

@@ -1,0 +1,33 @@
+﻿@using mvcCore.ViewModels
+@model loginViewModel;
+@{
+    ViewData["Title"] = "Log in";
+}
+
+<div class="d-flex justify-content-center align-items-center pt-3">
+    <div class="card p-4 shadow-lg rounded" style="width: 100%; max-width: 400px;">
+        <h2 class="text-center mb-4">@ViewData["Title"]</h2>
+            <form id="account" method="post" action="/Account/Login">
+              <div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
+                <div class=" mb-3">
+                    <label asp-for="Email" class="form-label">Email</label>
+                    <input asp-for="Email" class="form-control" placeholder="name@example.com" />
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+                <div class=" mb-3">
+                    <label asp-for="Password" class="form-label">Password</label>
+                    <input asp-for="Password" class="form-control" />
+                    <span asp-validation-for="Password" class="text-danger"></span>
+                </div>
+                <div class="mb-1">
+                    <a asp-controller="Account" asp-action="VerifyEmail">Forget Password?</a>
+                </div>
+                <button id="login-submit" type="submit" class="w-100 btn btn-lg btn-primary">Log in</button>
+                
+            </form>
+        </div>
+    </div>
+
+    @section Scripts {
+                <partial name="_ValidationScriptsPartial" />
+    }

@@ -1,0 +1,1049 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|d:\\pucit\\semester 6\\system enterprises\\projects\\mvc\\mvccore\\mvccore\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\bookshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\bookshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\viewmodels\\verifyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\viewmodels\\verifyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\migrations\\bookshopcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\migrations\\bookshopcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\book\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\book\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\admin\\usersmanagerview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\admin\\usersmanagerview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\admin\\books.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\admin\\books.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\wwwroot\\js\\scripts.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\wwwroot\\js\\scripts.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\wwwroot\\js\\datatables-simple-demo.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\wwwroot\\js\\datatables-simple-demo.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\book\\productlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\book\\productlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\order\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\order\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\home\\notfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\home\\notfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\home\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\home\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\projectrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\projectrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\migrations\\20250316141739_addidentitytobookshopdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\migrations\\20250316141739_addidentitytobookshopdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\book\\bookform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\book\\bookform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\account\\verifyemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\account\\verifyemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\order\\addressform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\order\\addressform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\shared\\components\\cart\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\shared\\components\\cart\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\viewcomponents\\cartviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\viewcomponents\\cartviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\return.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\return.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\viewmodels\\changepasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\viewmodels\\changepasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\mvccore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\mvccore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "mvcCore\\Controllers\\AccountController.cs",
+              "ViewState": "AQIAAKMAAAAAAAAAAADwvw4AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T19:00:17.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "registerViewModel.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ViewModels\\registerViewModel.cs",
+              "RelativeDocumentMoniker": "mvcCore\\ViewModels\\registerViewModel.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ViewModels\\registerViewModel.cs",
+              "RelativeToolTip": "mvcCore\\ViewModels\\registerViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAABtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T18:23:46.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "loginViewModel.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ViewModels\\loginViewModel.cs",
+              "RelativeDocumentMoniker": "mvcCore\\ViewModels\\loginViewModel.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ViewModels\\loginViewModel.cs",
+              "RelativeToolTip": "mvcCore\\ViewModels\\loginViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T18:20:33.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "verifyViewModel.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ViewModels\\verifyViewModel.cs",
+              "RelativeDocumentMoniker": "mvcCore\\ViewModels\\verifyViewModel.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ViewModels\\verifyViewModel.cs",
+              "RelativeToolTip": "mvcCore\\ViewModels\\verifyViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T18:31:02.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Account\\Login.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-16T18:54:55.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookShopContext.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\BookShopContext.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\BookShopContext.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\BookShopContext.cs",
+              "RelativeToolTip": "mvcCore\\Models\\BookShopContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T16:17:00.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "mvcCore\\Controllers\\AdminController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAACgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T17:23:49.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookShopContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Migrations\\BookShopContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Migrations\\BookShopContextModelSnapshot.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Migrations\\BookShopContextModelSnapshot.cs",
+              "RelativeToolTip": "mvcCore\\Migrations\\BookShopContextModelSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T18:55:23.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-15T16:55:00.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAAAwAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-19T12:02:28.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Book\\Details.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Book\\Details.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Book\\Details.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Book\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-15T17:56:43.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Book\\Cart.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Book\\Cart.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Book\\Cart.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Book\\Cart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADUAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T18:44:12.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-16T18:04:32.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AQIAAJAAAAAAAAAAAAAAAEgAAABPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-22T22:43:59.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Admin\\Orders.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Admin\\Orders.cshtml",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAABwAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-23T17:06:12.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "scripts.js",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\js\\scripts.js",
+              "RelativeDocumentMoniker": "mvcCore\\wwwroot\\js\\scripts.js",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\js\\scripts.js",
+              "RelativeToolTip": "mvcCore\\wwwroot\\js\\scripts.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-23T19:17:10.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "mvcCore\\wwwroot\\js\\site.js",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "mvcCore\\wwwroot\\js\\site.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-23T19:17:18.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsersManagerView.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\UsersManagerView.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Admin\\UsersManagerView.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\UsersManagerView.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Admin\\UsersManagerView.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-23T19:26:38.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "datatables-simple-demo.js",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\js\\datatables-simple-demo.js",
+              "RelativeDocumentMoniker": "mvcCore\\wwwroot\\js\\datatables-simple-demo.js",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\js\\datatables-simple-demo.js",
+              "RelativeToolTip": "mvcCore\\wwwroot\\js\\datatables-simple-demo.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-23T19:16:56.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-22T22:49:49.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Books.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\Books.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Admin\\Books.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\Books.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Admin\\Books.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-22T22:55:48.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\DashboardViewModel.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\DashboardViewModel.cs",
+              "RelativeToolTip": "mvcCore\\Models\\DashboardViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T18:48:01.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "productlist.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Book\\productlist.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Book\\productlist.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Book\\productlist.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Book\\productlist.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADcAAABHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-15T21:43:14.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "mvcCore\\Controllers\\OrderController.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAYwAkAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T17:02:54.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Controllers\\BookController.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\BookController.cs",
+              "RelativeToolTip": "mvcCore\\Controllers\\BookController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEAAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T16:41:22.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\Invoice.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Invoice.cs",
+              "RelativeToolTip": "mvcCore\\Models\\Invoice.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAIwBEAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:45:16.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Order\\Index.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Order\\Index.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAAEgAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-18T18:39:51.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "orders.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Order\\orders.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Order\\orders.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Order\\orders.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Order\\orders.cshtml",
+              "ViewState": "AQIAACAAAAAAAAAAAAAYwEoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-19T11:06:18.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-15T17:33:13.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Program.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Program.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Program.cs",
+              "RelativeToolTip": "mvcCore\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADoAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T16:11:18.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "styles.css",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\css\\styles.css",
+              "RelativeDocumentMoniker": "mvcCore\\wwwroot\\css\\styles.css",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\css\\styles.css",
+              "RelativeToolTip": "mvcCore\\wwwroot\\css\\styles.css",
+              "ViewState": "AQIAAMQGAAAAAAAAAAAgwMsGAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-22T23:04:06.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-18T22:15:35.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "mvcCore\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "mvcCore\\wwwroot\\css\\site.css",
+              "ViewState": "AQIAAEYAAAAAAAAAAAAAAB8AAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-15T20:18:27.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\CartService.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\CartService.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\CartService.cs",
+              "RelativeToolTip": "mvcCore\\Models\\CartService.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAIwEAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T18:37:51.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "NotFound.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Home\\NotFound.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Home\\NotFound.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Home\\NotFound.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Home\\NotFound.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-20T23:26:42.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Home\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Home\\AccessDenied.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Home\\AccessDenied.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Home\\AccessDenied.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-20T23:17:23.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "mvcCore\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwCQAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T22:13:47.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "create.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\create.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Admin\\create.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\create.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Admin\\create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-20T17:30:55.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ProjectRole.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\ProjectRole.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\ProjectRole.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\ProjectRole.cs",
+              "RelativeToolTip": "mvcCore\\Models\\ProjectRole.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T17:21:05.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20250316141739_AddIdentityToBookShopDB.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Migrations\\20250316141739_AddIdentityToBookShopDB.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Migrations\\20250316141739_AddIdentityToBookShopDB.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Migrations\\20250316141739_AddIdentityToBookShopDB.cs",
+              "RelativeToolTip": "mvcCore\\Migrations\\20250316141739_AddIdentityToBookShopDB.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABkAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T14:28:42.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "bookform.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Book\\bookform.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Book\\bookform.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Book\\bookform.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Book\\bookform.cshtml",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-15T17:34:36.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Account\\Register.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-16T20:09:08.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "VerifyEmail.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Account\\VerifyEmail.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Account\\VerifyEmail.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Account\\VerifyEmail.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Account\\VerifyEmail.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAABhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-16T21:11:05.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "changePassword.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Account\\changePassword.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Account\\changePassword.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Account\\changePassword.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Account\\changePassword.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-16T21:15:27.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AddressForm.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Order\\AddressForm.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Order\\AddressForm.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Order\\AddressForm.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Order\\AddressForm.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAAMAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-18T20:15:33.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Address.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\Address.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Address.cs",
+              "RelativeToolTip": "mvcCore\\Models\\Address.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAsAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T20:17:28.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\Order.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Order.cs",
+              "RelativeToolTip": "mvcCore\\Models\\Order.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAsAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:45:18.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\Components\\Cart\\Default.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Shared\\Components\\Cart\\Default.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\Components\\Cart\\Default.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Shared\\Components\\Cart\\Default.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAACGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T20:20:54.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CartViewComponent.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\ViewComponents\\CartViewComponent.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\ViewComponents\\CartViewComponent.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\ViewComponents\\CartViewComponent.cs",
+              "RelativeToolTip": "mvcCore\\Views\\ViewComponents\\CartViewComponent.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T20:18:38.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\CartItem.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\CartItem.cs",
+              "RelativeToolTip": "mvcCore\\Models\\CartItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T18:35:35.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Return.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Return.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\Return.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Return.cs",
+              "RelativeToolTip": "mvcCore\\Models\\Return.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAwBcAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:45:19.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "mvcCore\\Models\\ApplicationUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T11:37:19.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\Book.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Book.cs",
+              "RelativeToolTip": "mvcCore\\Models\\Book.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:47:12.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "mvcCore\\Models\\ErrorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:45:13.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "changePasswordViewModel.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ViewModels\\changePasswordViewModel.cs",
+              "RelativeDocumentMoniker": "mvcCore\\ViewModels\\changePasswordViewModel.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ViewModels\\changePasswordViewModel.cs",
+              "RelativeToolTip": "mvcCore\\ViewModels\\changePasswordViewModel.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAwBUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T18:31:52.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "mvcCore\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAACAAAABwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-16T18:04:59.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "mvcCore\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-16T18:13:49.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeToolTip": "mvcCore\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-16T18:13:42.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "mvcCore",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\mvcCore.csproj",
+              "RelativeDocumentMoniker": "mvcCore\\mvcCore.csproj",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\mvcCore.csproj",
+              "RelativeToolTip": "mvcCore\\mvcCore.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-16T12:20:57.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "mvcCore\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "mvcCore\\ScaffoldingReadMe.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-03-16T18:04:12.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\appsettings.json",
+              "RelativeDocumentMoniker": "mvcCore\\appsettings.json",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\appsettings.json",
+              "RelativeToolTip": "mvcCore\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-15T16:28:36.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "mvcCore\\appsettings.Development.json",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\appsettings.Development.json",
+              "RelativeToolTip": "mvcCore\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-16T11:08:15.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-15T17:33:18.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "mvcCore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "mvcCore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-15T17:33:26.77Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

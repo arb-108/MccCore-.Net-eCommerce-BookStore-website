@@ -1,0 +1,37 @@
+﻿@model List<ApplicationUser>
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+<div class="container mt-2">
+   <h1 class="mt-4">Users</h1>
+    <ol class="breadcrumb mb-4">
+        @* <li class="breadcrumb-item active">Orders</li> *@
+    </ol>
+    <table class="table" id="datatablesSimple">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+            @for (int i = 0; i < Model.Count; i++)
+            {
+                <tr>
+                    <td>@(i + 1)</td>
+                    <td>@Model[i].FullName</td>
+                    <td>@Model[i].Email</td>
+                    <td>?</td>
+                    <td>
+                        <a asp-action="EditUser" asp-route-id="@Model[i].Id" class="btn btn-warning btn-sm">Edit</a>
+                        <a asp-action="DeleteUser" asp-route-id="@Model[i].Id" class="btn btn-danger btn-sm">Delete</a>
+                    </td>
+                </tr>
+            }
+    </tbody>
+</table>
+
+</div>
