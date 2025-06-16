@@ -1,0 +1,48 @@
+﻿version: '3.4'
+
+networks:
+  studentappnetwork:
+
+services:
+  mvccoredb:  # lowercase service name
+    container_name: mvccoredb
+    build:
+      context: ./sqlserver
+      dockerfile: Dockerfile
+    image: mvccoredb  # lowercase image name
+    ports:
+      - "8002:1433"
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=mrAhmad123#
+    volumes:
+      - ./db-scripts:/db-scripts
+    command: >
+      /bin/bash -c "
+        /opt/mssql/bin/sqlservr & 
+        echo '⏳ Waiting for SQL Server to be ready...'; 
+        for i in {1..30}; do 
+          /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P mrAhmad123# -Q 'SELECT 1' && break;
+          echo '❌ SQL Server not ready yet... retrying in 2s'; 
+          sleep 2; 
+        done && 
+        echo '✅ Running init script...' && 
+        /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P mrAhmad123# -i /db-scripts/script.sql && 
+        echo '✅ Initialization complete.' && 
+        tail -f /dev/null
+      "
+    networks:
+      - studentappnetwork
+
+  mvccore:
+    container_name: mvccore
+    image: mvccore  # lowercase image name
+    build:
+      context: .
+      dockerfile: mvcCore/Dockerfile
+    ports:
+      - "8001:8080"
+    depends_on:
+      - mvccoredb
+    networks:
+      - studentappnetwork

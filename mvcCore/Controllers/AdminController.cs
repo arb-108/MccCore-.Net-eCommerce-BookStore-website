@@ -56,16 +56,38 @@ namespace mvcCore.Controllers
 
             return View(books);
 		}
-		public async Task<IActionResult> UsersManagerView()
-		{
-			var allusers = await _userManager.Users.ToListAsync();
-			return View(allusers);
-		}
-
-        public async Task<IActionResult> Orders()
+        public async Task<IActionResult> UsersManagerView()
         {
-            
-            var invoices = await _context.Invoices.ToListAsync();
+            var users = await _userManager.Users.ToListAsync();
+
+            var userViewModels = new List<ApplicationUserViewModel>();
+
+            foreach (var user in users)
+            {
+                var roles = await _userManager.GetRolesAsync(user);
+                userViewModels.Add(new ApplicationUserViewModel
+                {
+                    Id = user.Id,
+                    Email = user.Email,
+                    FullName = user.FullName,
+                    Role = roles.FirstOrDefault()
+                });
+            }
+
+            return View(userViewModels);
+        }
+
+        public async Task<IActionResult> Orders(string status="all")
+        {
+            List<Invoice> invoices;
+            if (status == "all")
+			{
+				 invoices = await _context.Invoices.ToListAsync();
+			}
+			else
+			{
+                invoices = await _context.Invoices.Where(o=>o.Status==status).ToListAsync();
+            }
 
             return View(invoices);
         }
@@ -92,6 +114,12 @@ namespace mvcCore.Controllers
             }
 
             return RedirectToAction("Orders", "Admin");
+        }
+
+        [Authorize(Policy = "HRPolicy")]
+        public IActionResult HRDashboard()
+        {
+            return View();
         }
 
         public IActionResult Create()

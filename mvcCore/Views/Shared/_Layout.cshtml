@@ -10,6 +10,7 @@
 </head>
 <body>
     <header>
+       
     <nav class="navbar navbar-expand-sm navbar-light bg-white border-bottom box-shadow">
         <div class="container-fluid">
             <a class="navbar-brand d-flex align-items-center" asp-area="" asp-controller="Home" asp-action="Index">
@@ -33,6 +34,10 @@
             </div>
         </div>
     </nav>
+        <div id="notificationBar" class="alert alert-primary shadow-sm position-absolute end-0 mt-2 me-2 d-none"
+             style="top: 75px; z-index: 1055; transition: opacity 0.5s ease;">
+            <span id="notificationMessage"></span>
+        </div>
 </header>
 
     <div class="container">
@@ -45,6 +50,7 @@
             @RenderBody()
         </main>
     </div>
+    
 
     <footer class="border-top footer text-muted">
         <div class="container">
@@ -57,3 +63,31 @@
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.5/signalr.min.js"></script>
+<script>
+    const connection = new signalR.HubConnectionBuilder()
+        .withUrl("/notificationHub")
+        .build();
+
+    connection.start().catch(err => console.error(err.toString()));
+
+    connection.on("ReceiveNotification", function (message) {
+        const bar = document.getElementById("notificationBar");
+        const msg = document.getElementById("notificationMessage");
+
+        msg.textContent = message;
+        bar.classList.remove("d-none");
+        bar.classList.add("show"); 
+
+       
+        setTimeout(() => {
+            bar.classList.remove("show"); 
+
+            
+            setTimeout(() => {
+                bar.classList.add("d-none");
+            }, 500); 
+        }, 5000);
+    });
+</script>

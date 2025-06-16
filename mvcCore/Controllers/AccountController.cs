@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.IdentityModel.Tokens;
 using mvcCore.Models;
 using mvcCore.ViewModels;
+using System.Security.Claims;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace mvcCore.Controllers
@@ -76,7 +77,9 @@ namespace mvcCore.Controllers
                 var result= await _userManager.CreateAsync(user,model.Password);
                 if (result.Succeeded)
                 {
+                    //var claim = new Claim("Department", "HR");
                     await _userManager.AddToRoleAsync(user, "User");
+                    //await _userManager.AddClaimAsync(user, claim);
                     return RedirectToAction("Login", "Account");
                 }
                 else

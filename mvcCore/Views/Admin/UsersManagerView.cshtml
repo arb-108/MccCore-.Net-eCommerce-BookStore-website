@@ -1,4 +1,5 @@
-﻿@model List<ApplicationUser>
+﻿@model List<ApplicationUserViewModel>
+
 @{
     Layout = "~/Views/Shared/_AdminLayout.cshtml";
 }
@@ -24,7 +25,7 @@
                     <td>@(i + 1)</td>
                     <td>@Model[i].FullName</td>
                     <td>@Model[i].Email</td>
-                    <td>?</td>
+                    <td>@Model[i].Role</td>
                     <td>
                         <a asp-action="EditUser" asp-route-id="@Model[i].Id" class="btn btn-warning btn-sm">Edit</a>
                         <a asp-action="DeleteUser" asp-route-id="@Model[i].Id" class="btn btn-danger btn-sm">Delete</a>

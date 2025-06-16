@@ -26,7 +26,7 @@
                     <span class="fw-bold">@Model.PendingOrders</span>
                 </div>
                 <div class="card-footer d-flex align-items-center justify-content-between">
-                     <a class="small text-white stretched-link" asp-action="Orders" asp-controller="Admin">View Details</a>
+                <a class="small text-white stretched-link" asp-action="Orders" asp-controller="Admin" asp-route-status="Pending">View Details</a>
                     <div class="small text-white"><i class="fas fa-angle-right"></i></div>
                 </div>
             </div>
@@ -38,7 +38,7 @@
                     <span class="fw-bold">@Model.DeliveredOrders</span>
                 </div>
                 <div class="card-footer d-flex align-items-center justify-content-between">
-                     <a class="small text-white stretched-link" asp-action="Orders" asp-controller="Admin">View Details</a>
+                <a class="small text-white stretched-link" asp-action="Orders" asp-controller="Admin" asp-route-status="Delivered">View Details</a>
                     <div class="small text-white"><i class="fas fa-angle-right"></i></div>
                 </div>
             </div>
@@ -50,7 +50,7 @@
                 <span class="fw-bold">@Model.CancelledOrders</span>
             </div>
             <div class="card-footer d-flex align-items-center justify-content-between">
-                <a class="small text-white stretched-link" asp-action="Orders" asp-controller="Admin">View Details</a>
+                <a class="small text-white stretched-link" asp-action="Orders" asp-controller="Admin" asp-route-status="Cancel">View Details</a>
                 <div class="small text-white"><i class="fas fa-angle-right"></i></div>
             </div>
         </div>

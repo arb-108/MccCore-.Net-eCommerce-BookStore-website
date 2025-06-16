@@ -29,7 +29,7 @@ namespace mvcCore.Controllers
         }
 
         [HttpGet]
-        [Authorize]
+        //[Authorize]
         public async Task<IActionResult> Productlist(int ? page)
         {
             int pageSize = 12;

@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using mvcCore.Hubs;
 using mvcCore.Models;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -7,7 +8,7 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 builder.Services.AddDbContext<BookShopContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("bookshop")));
+    options.UseSqlServer(builder.Configuration.GetConnectionString("bookshop"), sql => sql.EnableRetryOnFailure()));
 
 builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
 {
@@ -20,6 +21,11 @@ builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
 }).AddRoles<IdentityRole>()
 .AddEntityFrameworkStores<BookShopContext>()
 .AddDefaultTokenProviders();
+builder.Services.AddAuthorization(options =>
+{
+    options.AddPolicy("HRPolicy", policy =>
+        policy.RequireClaim("Department", "HR"));
+});
 
 builder.Services.AddSingleton<IHttpContextAccessor, HttpContextAccessor>();
 builder.Services.AddScoped<CartService>();
@@ -28,6 +34,7 @@ builder.Services.ConfigureApplicationCookie(options =>
 {
     options.AccessDeniedPath = "/Home/AccessDenied";
 });
+builder.Services.AddSignalR();
 
 
 builder.Services.AddRazorPages();
@@ -64,6 +71,8 @@ app.Use(async (context, next) =>
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");
+
+app.MapHub<NotificationsHub>("/notificationHub");
 
 app.MapRazorPages();
 app.Run();

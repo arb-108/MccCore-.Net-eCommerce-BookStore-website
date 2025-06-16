@@ -1,0 +1,54 @@
+name: dockercompose8290427509140344264
+services:
+  mvccore:
+    build:
+      context: D:\PUCIT\Semester 6\System Enterprises\Projects\mvc\mvcCore
+      dockerfile: mvcCore/Dockerfile
+    container_name: mvccore
+    depends_on:
+      mvccoredb:
+        condition: service_healthy
+        required: true
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: "8080"
+    image: mvccore
+    networks:
+      studentappnetwork: null
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8001"
+        protocol: tcp
+      - mode: ingress
+        target: 8080
+        protocol: tcp
+  mvccoredb:
+    build:
+      context: D:\PUCIT\Semester 6\System Enterprises\Projects\mvc\mvcCore\sqlserver
+      dockerfile: Dockerfile
+    command:
+      - /bin/bash
+      - -c
+      - "\n  # Start SQL Server in background\n  /opt/mssql/bin/sqlservr &\n  \n  # Wait for SQL Server to be fully ready\n  echo '⏳ Waiting for SQL Server to be ready...';\n  for i in {1..30}; do\n    /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P 'mrAhmad123#' -Q 'SELECT 1' >/dev/null 2>&1\n    if [ $$? -eq 0 ]; then\n      echo '✅ SQL Server is ready';\n      break;\n    else\n      echo '❌ SQL Server not ready yet... retrying in 2s';\n      sleep 2;\n    fi\n    \n    if [ $$i -eq 30 ]; then\n      echo '❌ ERROR: SQL Server did not start within 60 seconds';\n      exit 1;\n    fi\n  done\n  \n  # Run initialization script with verification\n  echo '⏳ Running database initialization...';\n  /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P 'mrAhmad123#' -i /db-scripts/script.sql\n  \n  # Verify Books table was created\n  echo '⏳ Verifying table creation...';\n  /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P 'mrAhmad123#' -d BookShop -Q \"\n    IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'Books')\n    BEGIN\n      RAISERROR('ERROR: Books table was not created', 16, 1);\n    END\n    ELSE\n      PRINT 'VERIFIED: Books table exists';\n  \"\n  \n  echo '✅ Database initialization complete';\n  tail -f /dev/null\n"
+    container_name: mvccoredb
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: mrAhmad123#
+    image: mvccoredb
+    networks:
+      studentappnetwork: null
+    ports:
+      - mode: ingress
+        target: 1433
+        published: "8002"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: D:\PUCIT\Semester 6\System Enterprises\Projects\mvc\mvcCore\db-scripts
+        target: /db-scripts
+        bind:
+          create_host_path: true
+networks:
+  studentappnetwork:
+    name: dockercompose8290427509140344264_studentappnetwork

@@ -1,0 +1,71 @@
+name: dockercompose8290427509140344264
+services:
+  mvccore:
+    build:
+      context: D:\PUCIT\Semester 6\System Enterprises\Projects\mvc\mvcCore
+      dockerfile: mvcCore/Dockerfile
+    container_name: mvccore
+    depends_on:
+      mvccoredb:
+        condition: service_healthy
+        required: true
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: "8080"
+    image: mvccore
+    networks:
+      studentappnetwork: null
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8001"
+        protocol: tcp
+      - mode: ingress
+        target: 8080
+        protocol: tcp
+  mvccoredb:
+    build:
+      context: D:\PUCIT\Semester 6\System Enterprises\Projects\mvc\mvcCore\sqlserver
+      dockerfile: Dockerfile
+    command:
+      - /bin/bash
+      - -c
+      - "\n  # Start SQL Server in background\n  /opt/mssql/bin/sqlservr &\n  \n  # Wait for SQL Server (60 second timeout)\n  echo '⏳ Waiting for SQL Server...';\n  for i in {1..30}; do\n    /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P 'mrAhmad123#' -Q 'SELECT 1' >/dev/null 2>&1\n    if [ $$? -eq 0 ]; then\n      echo '✅ SQL Server ready';\n      break;\n    fi\n    sleep 2;\n    [ $$i -eq 30 ] && echo '❌ SQL Server timeout' && exit 1;\n  done\n  \n  # Run initialization script\n  echo '⏳ Initializing database...';\n  /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P 'mrAhmad123#' -i /db-scripts/script.sql\n  \n  # Critical stabilization steps\n  echo '⌛ Stabilizing database...';\n  sleep 3  # Allow transactions to complete\n  /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P 'mrAhmad123#' -d BookShop -Q \"CHECKPOINT\"\n  sleep 2  # Ensure checkpoint completes\n  \n  # Resilient verification\n  echo '⏳ Verifying tables...';\n  /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P 'mrAhmad123#' -d BookShop -Q \"\n    BEGIN TRY\n      IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'Books')\n      BEGIN\n        -- Emergency table creation if missing\n        CREATE TABLE Books (\n          Id INT PRIMARY KEY IDENTITY(1,1),\n          Title NVARCHAR(100),\n          Author NVARCHAR(100)\n        );\n        PRINT '⚠️ Created missing Books table';\n      END\n      ELSE\n        PRINT '✅ Books table verified';\n    END TRY\n    BEGIN CATCH\n      PRINT '⚠️ Verification error: ' + ERROR_MESSAGE();\n    END CATCH\n  \"\n  \n  echo '\U0001F680 Database ready';\n  tail -f /dev/null\n"
+    container_name: mvccoredb
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: mrAhmad123#
+    healthcheck:
+      test:
+        - CMD
+        - /opt/mssql-tools/bin/sqlcmd
+        - -S
+        - localhost
+        - -U
+        - sa
+        - -P
+        - mrAhmad123#
+        - -d
+        - BookShop
+        - -Q
+        - SELECT COUNT(*) FROM sys.tables WHERE name = 'Books'
+      timeout: 5s
+      interval: 5s
+      retries: 5
+    image: mvccoredb
+    networks:
+      studentappnetwork: null
+    ports:
+      - mode: ingress
+        target: 1433
+        published: "8002"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: D:\PUCIT\Semester 6\System Enterprises\Projects\mvc\mvcCore\db-scripts
+        target: /db-scripts
+        bind:
+          create_host_path: true
+networks:
+  studentappnetwork:
+    name: dockercompose8290427509140344264_studentappnetwork

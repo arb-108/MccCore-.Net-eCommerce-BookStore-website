@@ -1,0 +1,51 @@
+name: dockercompose8290427509140344264
+services:
+  mvccore:
+    build:
+      context: D:\PUCIT\Semester 6\System Enterprises\Projects\mvc\mvcCore
+      dockerfile: mvcCore/Dockerfile
+    container_name: mvccore
+    depends_on:
+      mvccoreDB:
+        condition: service_started
+        required: true
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: "8080"
+    image: mvccore
+    networks:
+      studentappnetwork: null
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8001"
+        protocol: tcp
+      - mode: ingress
+        target: 8080
+        protocol: tcp
+  mvccoreDB:
+    command:
+      - bash
+      - -c
+      - "\n  /opt/mssql/bin/sqlservr & \n  sleep 20 && \n  /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P mrAhmad123# -i /db-scripts/script.sql &&\n  tail -f /dev/null\n"
+    container_name: mvccoreDB
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: mrAhmad123#
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    networks:
+      studentappnetwork: null
+    ports:
+      - mode: ingress
+        target: 1433
+        published: "8002"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: D:\PUCIT\Semester 6\System Enterprises\Projects\mvc\mvcCore\db-scripts
+        target: /db-scripts
+        bind:
+          create_host_path: true
+networks:
+  studentappnetwork:
+    name: dockercompose8290427509140344264_studentappnetwork
