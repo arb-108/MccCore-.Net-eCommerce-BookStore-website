@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("mvcCore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+80c7dd6064bc7f83cc8328f6c5a5711ce076e8f9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff14ba4db8b026b5115d6dedede1042d2777e016")]
 [assembly: System.Reflection.AssemblyProductAttribute("mvcCore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("mvcCore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

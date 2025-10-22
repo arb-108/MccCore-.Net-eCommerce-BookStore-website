@@ -3,28 +3,48 @@
   "WorkspaceRootPath": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|d:\\pucit\\semester 6\\system enterprises\\projects\\mvc\\mvccore\\mvccore\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|d:\\pucit\\semester 6\\system enterprises\\projects\\mvc\\mvccore\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|d:\\pucit\\semester 6\\system enterprises\\projects\\mvc\\mvccore\\db-scripts\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
-      "RelativeMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|solutionrelative:db-scripts\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|d:\\pucit\\semester 6\\system enterprises\\projects\\mvc\\mvccore\\mvccore\\mvccore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\mvccore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|solutionrelative:docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\db-scripts\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|solutionrelative:db-scripts\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\bookshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,16 +55,12 @@
       "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|d:\\pucit\\semester 6\\system enterprises\\projects\\mvc\\mvccore\\sqlserver\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\sqlserver\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|solutionrelative:sqlserver\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|d:\\pucit\\semester 6\\system enterprises\\projects\\mvc\\mvccore\\docker-compose.override.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\docker-compose.override.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|solutionrelative:docker-compose.override.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\mvccore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\mvccore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -65,10 +81,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\mvccore.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\mvccore.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -145,10 +157,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\shared\\components\\cart\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\shared\\components\\cart\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\admin\\hrdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -259,10 +267,6 @@
       "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -297,10 +301,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvccore\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{71567DE4-EBB1-498E-9432-1AA710792411}|mvcCore\\mvcCore.csproj|solutionrelative:mvccore\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|d:\\pucit\\semester 6\\system enterprises\\projects\\mvc\\mvccore\\db-scripts\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
-      "RelativeMoniker": "D:0:0:{7E6E97A7-9255-44AB-A3D7-D5826AD1AB00}|docker-compose.dcproj|solutionrelative:db-scripts\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
     }
   ],
   "DocumentGroupContainers": [
@@ -310,7 +310,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -318,32 +318,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Readme.md",
-              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Readme.md",
-              "RelativeDocumentMoniker": "mvcCore\\Readme.md",
-              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Readme.md",
-              "RelativeToolTip": "mvcCore\\Readme.md",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2025-06-16T11:34:44.886Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "script.sql ",
-              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\db-scripts\\script.sql",
-              "RelativeDocumentMoniker": "db-scripts\\script.sql",
-              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\db-scripts\\script.sql",
-              "RelativeToolTip": "db-scripts\\script.sql",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-06-16T08:22:53.357Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\appsettings.json",
               "RelativeDocumentMoniker": "mvcCore\\appsettings.json",
@@ -351,38 +326,36 @@
               "RelativeToolTip": "mvcCore\\appsettings.json",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAADAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-03-15T16:28:36.067Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-15T16:28:36.067Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Program.cs",
               "RelativeDocumentMoniker": "mvcCore\\Program.cs",
               "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Program.cs",
               "RelativeToolTip": "mvcCore\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAADAAAAArAAAA",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABcAAAAsAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-15T16:11:18.252Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-15T16:11:18.252Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "BookController.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\BookController.cs",
               "RelativeDocumentMoniker": "mvcCore\\Controllers\\BookController.cs",
-              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\BookController.cs",
-              "RelativeToolTip": "mvcCore\\Controllers\\BookController.cs",
-              "ViewState": "AQIAAHkAAAAAAAAAAAAwwIIAAAAsAAAA",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\BookController.cs*",
+              "RelativeToolTip": "mvcCore\\Controllers\\BookController.cs*",
+              "ViewState": "AQIAADIAAAAAAAAAAAAgwBkAAAAfAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-03-15T16:41:22.427Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 11,
               "Title": "BookShopContext.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\BookShopContext.cs",
               "RelativeDocumentMoniker": "mvcCore\\Models\\BookShopContext.cs",
@@ -390,12 +363,88 @@
               "RelativeToolTip": "mvcCore\\Models\\BookShopContext.cs",
               "ViewState": "AQIAABkAAAAAAAAAAAAAAAUAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-15T16:17:00.446Z",
+              "WhenOpened": "2025-03-15T16:17:00.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "mvcCore.csproj",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\mvcCore.csproj",
+              "RelativeDocumentMoniker": "mvcCore\\mvcCore.csproj",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\mvcCore.csproj",
+              "RelativeToolTip": "mvcCore\\mvcCore.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-16T12:20:57.024Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "mvcCore\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACQAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T22:13:47.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Models\\Order.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Order.cs",
+              "RelativeToolTip": "mvcCore\\Models\\Order.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAsAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T17:45:18.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Readme.md",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Readme.md",
+              "RelativeDocumentMoniker": "mvcCore\\Readme.md",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Readme.md",
+              "RelativeToolTip": "mvcCore\\Readme.md",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-06-16T11:34:44.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "mvcCore\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "mvcCore\\Controllers\\AccountController.cs",
+              "ViewState": "AQIAAHkAAAAAAAAAAAAmwCMAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T19:00:17.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "docker-compose.dcproj",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\docker-compose.dcproj",
+              "RelativeDocumentMoniker": "docker-compose.dcproj",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\docker-compose.dcproj",
+              "RelativeToolTip": "docker-compose.dcproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-01T15:17:02.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "docker-compose.yml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\docker-compose.yml",
               "RelativeDocumentMoniker": "docker-compose.yml",
@@ -403,12 +452,22 @@
               "RelativeToolTip": "docker-compose.yml",
               "ViewState": "AQIAAAoAAAAAAAAAAAAQwDAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2025-06-15T19:30:11.947Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-15T19:30:11.947Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
+              "Title": "script.sql ",
+              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\db-scripts\\script.sql",
+              "RelativeDocumentMoniker": "db-scripts\\script.sql",
+              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\db-scripts\\script.sql",
+              "RelativeToolTip": "db-scripts\\script.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-16T08:22:53.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\appsettings.Development.json",
               "RelativeDocumentMoniker": "mvcCore\\appsettings.Development.json",
@@ -416,12 +475,11 @@
               "RelativeToolTip": "mvcCore\\appsettings.Development.json",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-03-16T11:08:15.338Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-16T11:08:15.338Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "Dockerfile",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\sqlserver\\Dockerfile",
               "RelativeDocumentMoniker": "sqlserver\\Dockerfile",
@@ -429,12 +487,11 @@
               "RelativeToolTip": "sqlserver\\Dockerfile",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-06-15T21:48:47.316Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-15T21:48:47.316Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "docker-compose.override.yml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\docker-compose.override.yml",
               "RelativeDocumentMoniker": "docker-compose.override.yml",
@@ -442,12 +499,11 @@
               "RelativeToolTip": "docker-compose.override.yml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2025-06-15T21:41:44.155Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-15T21:41:44.155Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "Dockerfile",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Dockerfile",
               "RelativeDocumentMoniker": "mvcCore\\Dockerfile",
@@ -455,12 +511,11 @@
               "RelativeToolTip": "mvcCore\\Dockerfile",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAMAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-06-15T19:28:33.674Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-15T19:28:33.674Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 16,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "mvcCore\\Properties\\launchSettings.json",
@@ -472,20 +527,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "mvcCore.csproj",
-              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\mvcCore.csproj",
-              "RelativeDocumentMoniker": "mvcCore\\mvcCore.csproj",
-              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\mvcCore.csproj",
-              "RelativeToolTip": "mvcCore\\mvcCore.csproj",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAfAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-03-16T12:20:57.024Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 17,
               "Title": "efpt.config.json.user",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\efpt.config.json.user",
               "RelativeDocumentMoniker": "mvcCore\\efpt.config.json.user",
@@ -497,7 +539,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 18,
               "Title": "ScaffoldingReadMe.txt",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ScaffoldingReadMe.txt",
               "RelativeDocumentMoniker": "mvcCore\\ScaffoldingReadMe.txt",
@@ -509,7 +551,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 19,
               "Title": "mvcCore",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\mvcCore.csproj",
               "RelativeDocumentMoniker": "mvcCore\\mvcCore.csproj",
@@ -521,7 +563,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 21,
               "Title": "AdminController.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\AdminController.cs",
               "RelativeDocumentMoniker": "mvcCore\\Controllers\\AdminController.cs",
@@ -533,7 +575,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 22,
               "Title": "_AdminLayout.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\_AdminLayout.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Shared\\_AdminLayout.cshtml",
@@ -545,7 +587,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 23,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Shared\\_Layout.cshtml",
@@ -557,7 +599,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 20,
               "Title": "_LoginPartial.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\_LoginPartial.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Shared\\_LoginPartial.cshtml",
@@ -569,19 +611,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "mvcCore\\Controllers\\AccountController.cs",
-              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "mvcCore\\Controllers\\AccountController.cs",
-              "ViewState": "AQIAAHkAAAAAAAAAAAAmwCMAAAARAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-05T19:00:17.35Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 24,
               "Title": "NotificationsHub.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Hubs\\NotificationsHub.cs",
               "RelativeDocumentMoniker": "mvcCore\\Hubs\\NotificationsHub.cs",
@@ -593,7 +623,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 25,
               "Title": "Register.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Account\\Register.cshtml",
@@ -605,7 +635,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 26,
               "Title": "registerViewModel.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ViewModels\\registerViewModel.cs",
               "RelativeDocumentMoniker": "mvcCore\\ViewModels\\registerViewModel.cs",
@@ -617,7 +647,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 27,
               "Title": "AddressForm.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Order\\AddressForm.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Order\\AddressForm.cshtml",
@@ -629,7 +659,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 28,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Order\\Index.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Order\\Index.cshtml",
@@ -641,7 +671,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 29,
               "Title": "orders.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Order\\orders.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Order\\orders.cshtml",
@@ -653,7 +683,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 30,
               "Title": "OrderController.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\OrderController.cs",
               "RelativeDocumentMoniker": "mvcCore\\Controllers\\OrderController.cs",
@@ -665,7 +695,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 31,
               "Title": "Cart.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Book\\Cart.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Book\\Cart.cshtml",
@@ -677,7 +707,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 32,
               "Title": "CartViewComponent.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\ViewComponents\\CartViewComponent.cs",
               "RelativeDocumentMoniker": "mvcCore\\Views\\ViewComponents\\CartViewComponent.cs",
@@ -689,7 +719,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 33,
               "Title": "CartService.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\CartService.cs",
               "RelativeDocumentMoniker": "mvcCore\\Models\\CartService.cs",
@@ -701,7 +731,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 34,
               "Title": "UsersManagerView.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\UsersManagerView.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Admin\\UsersManagerView.cshtml",
@@ -713,7 +743,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 37,
               "Title": "Dashboard.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\Dashboard.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Admin\\Dashboard.cshtml",
@@ -725,7 +755,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 35,
               "Title": "ApplicationUserViewModel.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\ApplicationUserViewModel.cs",
               "RelativeDocumentMoniker": "mvcCore\\Models\\ApplicationUserViewModel.cs",
@@ -737,7 +767,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 36,
               "Title": "ApplicationUser.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\ApplicationUser.cs",
               "RelativeDocumentMoniker": "mvcCore\\Models\\ApplicationUser.cs",
@@ -749,7 +779,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 38,
               "Title": "Default.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\Components\\Cart\\Default.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Shared\\Components\\Cart\\Default.cshtml",
@@ -761,19 +791,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "mvcCore\\Controllers\\HomeController.cs",
-              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "mvcCore\\Controllers\\HomeController.cs",
-              "ViewState": "AQIAABMAAAAAAAAAAAAQwCQAAAAgAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-16T22:13:47.79Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 40,
               "Title": "create.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\create.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Admin\\create.cshtml",
@@ -785,7 +803,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 39,
               "Title": "HRDashboard.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\HRDashboard.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Admin\\HRDashboard.cshtml",
@@ -797,7 +815,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 41,
               "Title": "verifyViewModel.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ViewModels\\verifyViewModel.cs",
               "RelativeDocumentMoniker": "mvcCore\\ViewModels\\verifyViewModel.cs",
@@ -809,7 +827,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 42,
               "Title": "loginViewModel.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ViewModels\\loginViewModel.cs",
               "RelativeDocumentMoniker": "mvcCore\\ViewModels\\loginViewModel.cs",
@@ -821,7 +839,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 43,
               "Title": "changePasswordViewModel.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\ViewModels\\changePasswordViewModel.cs",
               "RelativeDocumentMoniker": "mvcCore\\ViewModels\\changePasswordViewModel.cs",
@@ -833,7 +851,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 44,
               "Title": "site.css",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "mvcCore\\wwwroot\\css\\site.css",
@@ -845,7 +863,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 45,
               "Title": "Login.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Account\\Login.cshtml",
@@ -857,7 +875,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 46,
               "Title": "BookShopContextModelSnapshot.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Migrations\\BookShopContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "mvcCore\\Migrations\\BookShopContextModelSnapshot.cs",
@@ -869,7 +887,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 47,
               "Title": "Privacy.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Home\\Privacy.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Home\\Privacy.cshtml",
@@ -881,7 +899,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 48,
               "Title": "Details.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Book\\Details.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Book\\Details.cshtml",
@@ -893,7 +911,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 49,
               "Title": "Orders.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\Orders.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Admin\\Orders.cshtml",
@@ -905,7 +923,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 51,
               "Title": "scripts.js",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\js\\scripts.js",
               "RelativeDocumentMoniker": "mvcCore\\wwwroot\\js\\scripts.js",
@@ -917,7 +935,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 52,
               "Title": "site.js",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\js\\site.js",
               "RelativeDocumentMoniker": "mvcCore\\wwwroot\\js\\site.js",
@@ -929,7 +947,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 53,
               "Title": "datatables-simple-demo.js",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\js\\datatables-simple-demo.js",
               "RelativeDocumentMoniker": "mvcCore\\wwwroot\\js\\datatables-simple-demo.js",
@@ -941,7 +959,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 50,
               "Title": "Books.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Admin\\Books.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Admin\\Books.cshtml",
@@ -953,7 +971,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 54,
               "Title": "productlist.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Book\\productlist.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Book\\productlist.cshtml",
@@ -965,7 +983,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 55,
               "Title": "Invoice.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Invoice.cs",
               "RelativeDocumentMoniker": "mvcCore\\Models\\Invoice.cs",
@@ -977,7 +995,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 56,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\_ViewImports.cshtml",
@@ -989,7 +1007,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 57,
               "Title": "styles.css",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\wwwroot\\css\\styles.css",
               "RelativeDocumentMoniker": "mvcCore\\wwwroot\\css\\styles.css",
@@ -1001,7 +1019,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 58,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Home\\Index.cshtml",
@@ -1013,7 +1031,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 59,
               "Title": "NotFound.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Home\\NotFound.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Home\\NotFound.cshtml",
@@ -1025,7 +1043,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 60,
               "Title": "AccessDenied.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Home\\AccessDenied.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Home\\AccessDenied.cshtml",
@@ -1037,7 +1055,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 61,
               "Title": "ProjectRole.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\ProjectRole.cs",
               "RelativeDocumentMoniker": "mvcCore\\Models\\ProjectRole.cs",
@@ -1049,7 +1067,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 62,
               "Title": "20250316141739_AddIdentityToBookShopDB.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Migrations\\20250316141739_AddIdentityToBookShopDB.cs",
               "RelativeDocumentMoniker": "mvcCore\\Migrations\\20250316141739_AddIdentityToBookShopDB.cs",
@@ -1061,7 +1079,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 63,
               "Title": "bookform.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Book\\bookform.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Book\\bookform.cshtml",
@@ -1073,7 +1091,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 64,
               "Title": "VerifyEmail.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Account\\VerifyEmail.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Account\\VerifyEmail.cshtml",
@@ -1085,7 +1103,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 65,
               "Title": "changePassword.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Account\\changePassword.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Account\\changePassword.cshtml",
@@ -1097,19 +1115,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
-              "Title": "Order.cs",
-              "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Order.cs",
-              "RelativeDocumentMoniker": "mvcCore\\Models\\Order.cs",
-              "ToolTip": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Order.cs",
-              "RelativeToolTip": "mvcCore\\Models\\Order.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAsAAAAYAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-17T17:45:18.425Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 66,
               "Title": "CartItem.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\CartItem.cs",
               "RelativeDocumentMoniker": "mvcCore\\Models\\CartItem.cs",
@@ -1121,7 +1127,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 67,
               "Title": "Return.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Return.cs",
               "RelativeDocumentMoniker": "mvcCore\\Models\\Return.cs",
@@ -1133,7 +1139,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 68,
               "Title": "Book.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\Book.cs",
               "RelativeDocumentMoniker": "mvcCore\\Models\\Book.cs",
@@ -1145,7 +1151,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 69,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "mvcCore\\Models\\ErrorViewModel.cs",
@@ -1157,7 +1163,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 70,
               "Title": "Login.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
@@ -1169,7 +1175,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
+              "DocumentIndex": 71,
               "Title": "Register.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
@@ -1181,7 +1187,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 72,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
@@ -1193,7 +1199,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 73,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\_ViewStart.cshtml",
@@ -1205,7 +1211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 74,
               "Title": "_ValidationScriptsPartial.cshtml",
               "DocumentMoniker": "D:\\PUCIT\\Semester 6\\System Enterprises\\Projects\\mvc\\mvcCore\\mvcCore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "RelativeDocumentMoniker": "mvcCore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
